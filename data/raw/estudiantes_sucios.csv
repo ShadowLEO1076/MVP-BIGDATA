@@ -1,0 +1,25 @@
+id_estudiante,nombre,fecha_ingreso,edad,ciudad,promedio
+1, Juan Perez,2023-01-15,20.0,Quito,8.5
+2,Maria Garcia ,15/02/2023,-5.0,quito ,"9,0"
+2,luis rodriguez,2023.03.10,22.0,GUAYAQUIL,7.5
+3,Ana Gomez,2023-04-05,100.0,Cuenca,error
+4,  Carlos Ruiz,,19.0, quito,9.2
+5,Marta Lopez,2023-06-20,,Manta,8.0
+1, Juan Perez,2023-01-15,20.0,Quito,8.5
+2,Maria Garcia ,15/02/2023,-5.0,quito ,"9,0"
+2,luis rodriguez,2023.03.10,22.0,GUAYAQUIL,7.5
+3,Ana Gomez,2023-04-05,100.0,Cuenca,error
+4,  Carlos Ruiz,,19.0, quito,9.2
+5,Marta Lopez,2023-06-20,,Manta,8.0
+1, Juan Perez,2023-01-15,20.0,Quito,8.5
+2,Maria Garcia ,15/02/2023,-5.0,quito ,"9,0"
+2,luis rodriguez,2023.03.10,22.0,GUAYAQUIL,7.5
+3,Ana Gomez,2023-04-05,100.0,Cuenca,error
+4,  Carlos Ruiz,,19.0, quito,9.2
+5,Marta Lopez,2023-06-20,,Manta,8.0
+6, Leonardo Calvache, 2023-12-05, 101.0, Quitos, 5.5
+8, Bernabe Macias, 2023-12-06, 20.0, Quito, 10.0
+9, Ana Gomez, 2023-04-05, 100.0, Cuenca, error
+10, Daysi Vasquez, 2023-12-06, 18.0, Quito, 10.0
+11, Alvaro Noboa, 2023-12-06, 20.0, Quito, 10.0
+
