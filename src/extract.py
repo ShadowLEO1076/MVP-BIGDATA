@@ -13,7 +13,7 @@ def extract_data(file_path):
     try:
         if ext == '.csv':
             # Separador flexible (coma o punto y coma)
-            df = pd.read_csv(file_path, sep=None, engine='python', encoding='utf-8')
+            df = pd.read_csv(file_path, sep=None, engine='python', encoding='utf-8', on_bad_lines='skip')
             
         elif ext in ['.xlsx', '.xls']:
             # Lee la primera hoja por defecto

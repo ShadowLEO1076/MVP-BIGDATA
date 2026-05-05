@@ -1,11 +1,10 @@
 import sqlite3
 import os
 
-def load_to_sql(dim_estudiantes, dim_tiempo, fact_rendimiento):
+def load_to_sql(dim_estudiantes, dim_tiempo, fact_rendimiento, db_path="data/warehouse.db"):
     """
     Carga los DataFrames en una base de datos SQLite (Data Warehouse)
     """
-    db_path = "data/warehouse.db"
     
     print(f"--- Iniciando Carga en el Warehouse: {db_path} ---")
     

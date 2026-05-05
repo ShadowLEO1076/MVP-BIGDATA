@@ -35,7 +35,7 @@ def run_pipeline():
         
         # 5. FASE 3: CARGA (LOAD)
         # Persistencia en SQL (SQLite)
-        success = load_to_sql(dim_est, dim_tie, fact_ren)
+        success = load_to_sql(dim_est, dim_tie, fact_ren, db_path)
         
         if success:
             print("\n==========================================")
